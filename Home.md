@@ -1,15 +1,15 @@
 Currently following things are needed to be done
-- [ ] Video Sharing 
-- [ ] Blog Integration
-- [ ] Improve ImageView
-- [ ] Searchbar Completion 
-- [ ] Interface Updation
+- [ ] Video sharing 
+- [ ] Blog integration
+- [ ] Improve imageView
+- [ ] Search Bar completion 
+- [ ] Interface updation
 - [ ] Find minor bugs
-- [ ] kill minor bugs XD
+- [ ] Kill minor bugs XD
 
 Future prospects :-
-- [ ] Statistic Report Program (Big Deal :O)
-- [ ] Achievement Section 
+- [ ] Statistics report program (Big Deal :O)
+- [ ] Achievement section 
 - [ ] Improve the interface for funny XD
 - [ ] Find more minor bugs
 - [ ] Kill more minor bugs XD (never gets old :))
