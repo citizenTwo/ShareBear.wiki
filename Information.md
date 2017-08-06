@@ -1,0 +1,1 @@
+Click on edit and mark X between the boxes "[ ]" to check item on list
