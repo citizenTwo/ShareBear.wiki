@@ -5,7 +5,7 @@ Currently following things are needed to be done
 - [ ] Searchbar Completion 
 - [ ] Interface Updation
 - [ ] Find minor bugs
-- [ ] kill minor bugs XD
+- [X] kill minor bugs XD
 
 Future prospects :-
 - [ ] Statistic Report Program (Big Deal :O)
