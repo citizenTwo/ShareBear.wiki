@@ -1,5 +1,5 @@
 Currently following things are needed to be done
-- [ ] Video sharing 
+- [X] Video sharing 
 - [ ] Blog integration
 - [ ] Improve imageView
 - [ ] Search Bar completion 
